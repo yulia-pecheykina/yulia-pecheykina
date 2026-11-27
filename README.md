@@ -71,6 +71,7 @@
 <img src="https://img.shields.io/badge/-Docker-2496ED?style=flat-square&logo=docker&logoColor=white" alt="Docker">
 <img src="https://img.shields.io/badge/-Matplotlib-11557c?style=flat-square&logo=python&logoColor=white" alt="Matplotlib">
 </p>
+<p>Репозиторий: <a href="https://github.com/yulia-pecheykina/cian_parser"><code>cian_parser</code></a></p>
 
 </td>
 <td width="50%" valign="top">
@@ -84,6 +85,7 @@
 <img src="https://img.shields.io/badge/-SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white" alt="SQLite">
 <img src="https://img.shields.io/badge/-API-009688?style=flat-square&logo=fastapi&logoColor=white" alt="API">
 </p>
+<p>Репозиторий: <a href="https://github.com/yulia-pecheykina/project"><code>project</code></a></p>
 
 </td>
 </tr>
@@ -93,12 +95,12 @@
 
 ## ✧ Хакатоны
 
-| Хакатон | Результат |
-|---------|-----------|
-| **Nuclear IT Hack 2026** | Призёр, 3 место в кейсе «Что скрывают рамановские спектры» |
-| **Nuclear IT Hack 2026 (ноябрь)** | Участник |
-| **РВБ × НИЯУ МИФИ** | Участник |
-| **Импульс от Т1** | Участник |
+| Хакатон | Результат | Репозиторий |
+|---------|-----------|-------------|
+| **Nuclear IT Hack 2026** | Призёр, 3 место в кейсе «Что скрывают рамановские спектры» | [`raman_spectroscopy`](https://github.com/yulia-pecheykina/raman_spectroscopy) |
+| **Nuclear IT Hack 2026 (ноябрь)** | Участник | [`sasa-magic-team-s-desicion-making-system`](https://github.com/yulia-pecheykina/sasa-magic-team-s-desicion-making-system) |
+| **РВБ × НИЯУ МИФИ** | Участник | [`Закрытый репозиторий :(`](https://www.youtube.com/watch?v=BL8ZKeGCaIg) |
+| **Импульс от Т1** | Участник | [`vibecode_jam`](https://github.com/yulia-pecheykina/vibecode_jam) |
 
 ---
 
