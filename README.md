@@ -85,7 +85,7 @@
 <img src="https://img.shields.io/badge/-SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white" alt="SQLite">
 <img src="https://img.shields.io/badge/-API-009688?style=flat-square&logo=fastapi&logoColor=white" alt="API">
 </p>
-<p>Репозиторий: <a href="https://github.com/yulia-pecheykina/project"><code>project</code></a></p>
+<p>Репозиторий: <a href="https://github.com/yulia-pecheykina/ai-interview-platform"><code>ai-interview-platform</code></a></p>
 
 </td>
 </tr>
